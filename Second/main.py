@@ -1,18 +1,7 @@
-"""
-Layered Architecture (N-Tier Pattern) - Main Application Entry Point
-
-Presentation / Client Layer:
-- Handles user input / console UI
-- Calls Business Logic (Service Layer)
-- Formats and displays output to the user
-- Never interacts directly with MySQL or writes SQL queries
-"""
-
 from model.employee import Employee
 from model.product import Product
 from service.employee_service import EmployeeService
-from service.product_service import ProductService
-
+f
 
 def display_employees():
     service = EmployeeService()
@@ -245,7 +234,7 @@ def product_menu():
 
 def main():
     print("\n" + "=" * 55)
-    print("   🏢 LAYERED ARCHITECTURE MANAGEMENT SYSTEM (PDBC)")
+    print("   🏢 LAYERED ARCHITECTURE MANAGEMENT SYSTEM (SQLAlchemy)")
     print("=" * 55)
     while True:
         print("\nMain Menu:")
@@ -268,5 +257,5 @@ def main():
             print("Invalid option. Please choose 1, 2, 3, or 0.")
 
 
-if __name__ == "__main__":
-    main()
+
+main()
